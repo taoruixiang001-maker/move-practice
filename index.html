@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f6ef">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MOVE 跟练">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="在家从第一节肩背课开始。23 个动作，示范、发力讲解、中文语音和按次跟练。">
+<title>MOVE · 居家跟练</title>
+<style>
+:root{--ink:#103227;--bg:#f6f6ef;--green:#c6f876;--light:#e7ebdf;--small:#54675e;color:var(--ink);background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}body{margin:0}button,a,select,input{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button{cursor:pointer;background:none;border:0;font-weight:600;padding:0;text-align:inherit;min-height:44px}button:disabled{opacity:.55}button:active{transform:scale(.985)}a{text-underline-offset:4px}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #579a19;outline-offset:3px}main,.bar{max-width:1136px;margin:auto;padding:0 22px}main{padding-bottom:max(56px,env(safe-area-inset-bottom))}header{padding-top:env(safe-area-inset-top)}.bar,nav,.between,.row,.chips{display:flex;align-items:center;gap:10px}.between,.bar{justify-content:space-between}.bar{height:80px}.logo{font:italic 900 28px Arial;letter-spacing:-1px}.logo i{font:italic 900 27px Arial;letter-spacing:0;color:#539561}nav{gap:24px}nav button{font-size:16px;color:var(--small);position:relative}nav .sel{color:var(--ink)}nav .sel:after{content:"";position:absolute;bottom:0;left:15%;width:70%;height:4px;background:#638c4d;border-radius:8px}
+.hero{position:relative;background:var(--ink);border-radius:26px;overflow:hidden;isolation:isolate;color:white;padding:36px 42px}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#103227 40%,rgba(16,50,39,.93) 45%,transparent 62%),url(posters/bent-over-row.jpg) right top/59% auto no-repeat;z-index:-1}.hero h1{font-size:50px;letter-spacing:-.5px;margin:.32em 0 .2em}.hero .sub{color:#dce8dd;margin-bottom:24px;line-height:1.55}.eyebrow{font-size:13px;font-weight:700;letter-spacing:1px;color:#397348}.hero .eyebrow{color:var(--green)}h1,h2,p,h3{margin:0}h1{font-size:30px;letter-spacing:-.5px;line-height:1.3}h2{font-size:24px;margin:28px 0 14px}h3{font-size:19px}p{color:var(--small);font-size:16px;line-height:1.65;margin:10px 0}.sub,small{font-size:14px;color:var(--small);line-height:1.5}.btn,.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 23px;background:var(--ink);color:white;border-radius:16px;white-space:nowrap;font-weight:650}.lime{background:var(--green);color:var(--ink)}.light,.pill{background:var(--light);color:var(--ink)}.chips{overflow:auto;scrollbar-width:none;margin:0 0 16px;padding:3px 0}.chips::-webkit-scrollbar{display:none}.pill{border-radius:40px;font-size:15px;padding:0 20px;min-height:44px}.pill.sel{background:var(--ink);color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(197px,1fr));gap:26px 16px}.card{display:block;min-width:0;align-self:start}.thumb{aspect-ratio:4/5;position:relative;display:block;border-radius:18px;overflow:hidden;background:#e1dace}.thumb img{width:100%;height:100%;object-fit:cover}.thumb span{position:absolute;bottom:10px;right:10px;border-radius:100%;width:36px;height:36px;background:rgba(255,255,250,.91);display:grid;place-items:center}.thumb span:after{content:'';border:6px solid transparent;border-left:10px solid var(--ink);border-right:0;margin-left:3px}.card b,.course b{display:block;font-size:18px;line-height:1.35;margin:10px 0 3px}.card small{display:block;font-weight:450}.notice{font-size:14px;color:var(--small);margin:19px 0;line-height:1.6}.sheet{padding:24px;background:white;border-radius:22px;margin:16px auto}.narrow{max-width:730px;margin:auto}.course{display:flex;align-items:center;border-bottom:1px solid #d8ded3;gap:18px;padding:18px 0;width:100%}.course img{width:88px;border-radius:13px}.course b{margin:3px 0 6px}.course:after{content:'›';font-size:26px;margin-left:auto}.row>*{flex:1;min-width:0}.back{font-size:16px}.lead{font-size:19px;font-weight:650;line-height:1.5;margin:12px 0}.step{padding:14px 0;border-bottom:1px solid #e3e8e0}.step:last-child{border:0}.stack{display:grid;gap:12px}.big{font-size:58px;letter-spacing:-2px;font-weight:650;font-variant-numeric:tabular-nums;padding:18px 0}.playing header{display:none}.playing main{max-width:960px;padding-top:env(safe-area-inset-top)}.player{display:grid;grid-template-columns:minmax(312px,409px) minmax(0,1fr);gap:32px;align-items:center}.stage{border-radius:20px;overflow:hidden;background:var(--ink);position:relative;aspect-ratio:9/16;width:100%;max-width:46svh;margin:auto}.stage video{display:block;width:100%;height:100%;background:var(--ink)}.stage>button{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center}.stage>button span{display:grid;place-items:center;font-size:25px;border-radius:50%;background:#c6f876eb;color:var(--ink);width:72px;height:72px;padding-left:5px}.stage>button[hidden]{display:none}.top{min-height:60px}.top strong{font-size:17px}.context{margin:0 0 12px;font-size:16px}.controls{display:flex;justify-content:space-between;align-items:center;gap:5px;margin:6px 0}.controls button{font-size:15px;padding:0 8px}.controls .btn{padding:0 18px;min-height:45px}.seek{display:flex;align-items:center;gap:10px;font:14px Arial;font-variant-numeric:tabular-nums}.seek input{width:100%;accent-color:#32654c;height:32px;min-width:40px;margin:0}.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:10px 0 14px}.chapters button{font-size:14px;border-radius:11px;background:var(--light);text-align:center}.chapters .active{background:#ccf493}select{background:var(--bg);border:1px solid #bbcbbb;padding:12px;border-radius:10px}footer{text-align:center;margin-top:32px}#fault{color:#943b28}.primary{width:100%}
+@media(max-width:740px){
+ main,.bar{padding-left:16px;padding-right:16px}.bar{height:67px}nav{gap:17px}nav button{font-size:15px}.logo,.logo i{font-size:22px}
+ .hero{padding:22px 18px;border-radius:20px}.hero h1{font-size:29px;margin-top:10px}.hero .sub{font-size:13px;margin-bottom:19px}.hero:before{background:linear-gradient(90deg,#103227 36%,rgba(16,50,39,.93) 41%,transparent 63%),url(posters/bent-over-row.jpg) right top/60% auto no-repeat}.hero .btn{min-height:45px;padding:0 16px;font-size:15px;border-radius:13px}
+ h1{font-size:26px}h2{font-size:22px;margin-top:23px}.grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.card b{font-size:16px}.thumb{border-radius:14px}.thumb span{width:30px;height:30px;bottom:7px;right:7px}.pill{font-size:14px;padding:0 16px}.chips{gap:7px}.sheet{padding:18px}.btn{padding:0 15px}.player{display:block}.stage{max-width:min(100%,36svh);border-radius:14px}.top{min-height:51px}.top strong{font-size:16px}.top .sub{font-size:12px}.playing main{max-width:510px}.context{font-size:15px}.controls{margin:0}.course img{width:75px}.course b{font-size:17px}.course{gap:14px}
+}
+@media(max-width:365px){nav{gap:11px}.hero h1{font-size:25px}.bar{padding:0 12px}.hero:before{background-size:auto,59% auto}.card b{font-size:15px}.controls button{font-size:14px}}
+
+body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main,.bar{padding-inline:max(22px,env(safe-area-inset-left)) max(22px,env(safe-area-inset-right))}
+header{background:var(--bg)}
+.hero{min-height:clamp(275px,27vw,310px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.hero .btn{min-width:174px}
+.hero .eyebrow{font-variant-numeric:tabular-nums}
+.hero+.between{align-items:baseline}
+.hero+.between small{font-variant-numeric:tabular-nums;font-weight:500}
+.thumb img{display:block;transition:transform .3s ease}
+.card b{letter-spacing:-.25px}
+.card:focus-visible .thumb span,.card:hover .thumb span{background:var(--green)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .card:hover .thumb img{transform:scale(1.03)}
+ .btn:hover{filter:brightness(1.08)}
+}
+.step,.focus{display:flex;align-items:center;gap:18px}
+.step img,.focus img{flex:none;object-fit:cover;border-radius:14px}
+.step p{line-height:1.56;margin:7px 0}
+.step small{font-size:13px}
+.focus{margin:16px 0}
+.focus h2{margin:0 0 5px}
+.focus img{width:96px;height:120px}
+.focus .lead{margin:0;line-height:1.55;font-size:16px;color:#53695d}
+.easier{padding:12px 16px;background:#f1f5eb;border-radius:14px;margin-top:16px}
+.stack{margin-top:21px}
+.top{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;margin:0 auto 9px;min-height:65px}
+.top strong{font-size:19px}
+.back{justify-self:start;padding-right:6px;text-align:left;color:#275143}
+.quality{justify-self:end;display:flex;align-items:center;gap:1px;padding:2px;background:var(--light);border-radius:13px}
+.quality button{min-height:39px;min-width:53px;text-align:center;border-radius:11px;padding:0 9px;color:#55685e;font-size:14px}
+.quality button[aria-pressed=true]{background:var(--ink);color:var(--green)}
+.stage{max-width:min(100%,46svh)}
+.controls{display:grid;grid-template-columns:1.21fr repeat(4,1fr);column-gap:4px;margin:6px 0 0}
+.controls button,.controls .btn{padding:0 3px;min-height:44px;border-radius:13px;text-align:center;white-space:nowrap}
+.seek{min-height:40px}
+#clock{font-variant-numeric:tabular-nums}
+#fault{font-size:14px;line-height:1.6;margin:7px 0 10px}
+#fault:empty{display:none}
+.context{margin:8px 0 14px}
+aside{margin-top:24px;padding:16px 0;border-top:1px solid #dae2d4}
+aside strong{font-size:18px}
+aside p{margin-top:6px}
+aside small{display:block}
+.download{display:inline-block;text-decoration:none;padding:8px 0;font-size:15px;border-bottom:1px solid #72946b}
+.chapters button{min-height:44px}
+.chapters .active{background:var(--green)}
+@media(min-width:741px) and (max-width:889px){
+ .player{grid-template-columns: minmax(265px,1fr) minmax(325px,1fr);gap:20px}
+ .hero h1{font-size:43px}
+}
+@media(max-width:740px){
+ main,.bar{padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
+ .hero{min-height:clamp(196px,53vw,286px);padding-block:17px}
+ .hero:before{background-size:auto,max(61%,178px) auto}
+ .hero .btn{min-width:0}
+ .hero+.between small{font-size:13px}
+ .hero+.between h2{margin-bottom:10px}
+ .top{grid-template-columns:minmax(44px,1fr) auto minmax(92px,1fr);margin:0 0 5px;gap:5px;min-height:53px}
+ .top strong{font-size:16px;text-align:center;white-space:nowrap}
+ .quality button{min-width:43px;min-height:39px;padding:0 6px;font-size:13px}
+ .playing main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
+ .player .stage{width:100%;max-width:min(100%,35svh);border-radius:15px}
+ .chapters{grid-template-columns:repeat(6,1fr);gap:4px;margin:4px 0 8px}
+ .chapters button{font-size:14px}
+ .deck{margin-inline:auto;max-width:421px}
+ .context{margin:8px 0 10px;font-size:14px}
+ .step,.focus{gap:12px}
+ .step img{width:65px;height:81px}
+ .step p{font-size:15px}
+ .step small{font-size:12px}
+ .focus img{width:78px;height:97px}
+ .focus .lead{font-size:15px}
+ .focus h2{font-size:20px}
+ .sheet{padding:18px}
+ .deck .btn.primary{min-height:50px}
+ .stage>button span{font-size:21px;width:66px;height:66px}
+ .seek{min-height:33px}
+}
+@media(max-width:365px){
+ main,.bar{padding-inline:12px}
+ .hero:before{background-size:auto,61% auto}
+ .hero{padding:16px 14px;min-height:182px}
+ .hero .btn{min-height:42px;padding:0 14px;font-size:14px}
+ .hero .eyebrow{font-size:12px}
+ .top{grid-template-columns:50px auto 90px;gap:2px}
+ .top strong{font-size:15px}
+ .top .back{font-size:15px}
+ .quality button{min-width:42px}
+ .chapters{gap:3px}
+ .chapters button{font-size:13px}
+ .controls{gap:2px}
+ .card small{font-size:13px}
+ .step img{width:56px;height:70px}
+}
+@media(orientation:landscape) and (max-height:540px){
+ .playing main{max-width:800px}
+ .top{min-height:46px;margin:0}
+ .player{display:grid;align-items:start;grid-template-columns:minmax(125px,.78fr) minmax(275px,1.28fr);gap:16px}
+ .player .stage{max-width:calc(56svh - 32px)}
+ .deck{width:100%}
+ .controls{margin-top:0}
+ .chapters{grid-template-columns:repeat(6,1fr);margin:0}
+ .context{margin:6px 0 9px;font-size:14px}
+ .deck .primary{min-height:45px}
+}
+@media (max-width:620px){
+ .chips{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+ .chips .pill{padding:0;min-width:0;font-size:14px}
+}
+@media (max-width:353px){
+ .chips{gap:3px}
+ .chips .pill{font-size:13px}
+}
+@media (orientation:landscape) and (max-height:540px){
+ .player .stage{position:sticky;top:max(6px,env(safe-area-inset-top));margin:0 auto;max-width:calc(56svh - 34px)}
+ .playing main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+}
+@media (max-width:374px) and (max-height:687px){
+ .player .stage{max-width:clamp(162px,calc(56svh - 142px),35svh)}
+ .playing .top{margin:0;min-height:47px}
+ .playing .context{margin:6px 0 8px}
+ .deck .btn.primary{min-height:46px}
+}
+
+.sequence .pausebar,.sequence.betweenClips:not(.loadFailed) .playbar,.sequence .chapters[hidden]{display:none}
+.betweenClips .playbar{display:flex;align-items:center;gap:12px}
+.betweenClips .seek,.betweenClips .chapters,.betweenClips .controls button:not([data-go=toggle]){display:none}
+.betweenClips .controls{display:block;margin:0}
+.betweenClips .controls .btn{min-width:64px}
+.sequence.betweenClips .pausebar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.sequence .pausebar .btn{font-size:16px;padding:0 6px;min-height:48px}
+.sequence .context{font-size:15px;line-height:1.58}
+.sequence .context b{display:inline-block;font-size:17px;color:var(--ink);margin:3px 0}
+.interval:not([hidden]){position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4%;background:#103227;color:#f8f8f2;flex-direction:column;container-type:inline-size}
+.interval span{font-size:6cqw;font-weight:600}
+.interval b{display:grid;place-items:center;width:49cqw;height:49cqw;flex-shrink:0;border-radius:50%;font-size:13cqw;letter-spacing:-.4cqw;font-variant-numeric:tabular-nums;color:var(--green);background:radial-gradient(closest-side,#103227 91%,transparent 93%),conic-gradient(var(--green) var(--sweep),#38594b 0deg)}
+.interval img{width:42cqw;height:52.5cqw;object-fit:cover;border-radius:4cqw}
+.interval strong{font-size:6cqw}
+.interval small{font-size:5cqw;color:#cbd9c8;line-height:1.45;text-align:center}
+@media(max-width:365px){.sequence .pausebar .btn{font-size:14px}.sequence .context{font-size:14px}}
+.sheet .between:has(select){margin:12px 0}
+.sheet .between label{line-height:1.55}
+.sheet select{
+ -webkit-appearance:none;appearance:none;height:46px;min-width:94px;font-size:16px;padding:6px 32px 6px 12px;flex-shrink:0;
+ background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);
+ background-position:right 17px center,right 11px center;background-size:6px 6px;background-repeat:no-repeat
+}
+
+</style>
+</head>
+<body>
+<header><div class="bar">
+<button class="logo" data-go="home" aria-label="MOVE 首页"><i>///</i> MOVE</button>
+<nav aria-label="主导航"><button data-go="home">动作库</button><button data-go="course">六节课</button><button data-go="log">记录</button></nav>
+</div></header>
+<main><noscript>请在 Safari 中打开并启用 JavaScript 来选择动作。</noscript></main>
+<script>
+const library=[
+ {
+  "id": "bent-over-row",
+  "k": "row",
+  "name": "俯身哑铃划船",
+  "target": "背部",
+  "reps": 4,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚站稳，膝盖微弯，臀部向后送。背部自然伸展，双手垂在肩膀下方。",
+  "instruction": "沿着身体两侧把肘拉向下肋，感受背部中间向内靠拢。停稳，别借起身的力。",
+  "group": "肩背"
+ },
+ {
+  "id": "reverse-fly",
+  "k": "fly",
+  "name": "俯身反向飞鸟",
+  "target": "肩后侧",
+  "reps": 4,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚站稳，膝盖微弯，臀部向后送。背部自然伸展，双手垂在肩膀下方。",
+  "instruction": "手肘微弯，弯曲角度基本不变。用肘带着双臂向两侧打开，感受肩后侧用力，别向后划。",
+  "group": "肩背"
+ },
+ {
+  "id": "lateral-raise",
+  "k": "lateral",
+  "name": "哑铃侧平举",
+  "target": "肩外侧",
+  "reps": 4,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚站稳，掌心朝内，手臂放在大腿两侧。手肘微弯，手腕保持平直。",
+  "instruction": "想象用上臂把两侧的墙推开。感受肩膀外侧用力。抬到舒适高度，最多到肩高附近，别甩动。",
+  "group": "肩背"
+ },
+ {
+  "id": "front-raise",
+  "k": "front-raise",
+  "name": "哑铃前平举",
+  "target": "肩前侧",
+  "reps": 6,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚约与肩同宽，膝盖放松。掌心朝向大腿，手肘微弯，手腕和小臂保持一条直线。",
+  "instruction": "呼气，保持手肘微弯，慢慢抬到舒服的高度，最多到肩高附近。别耸肩，也别往后仰。",
+  "group": "肩背"
+ },
+ {
+  "id": "hammer-curl",
+  "k": "hammer-curl",
+  "name": "锤式弯举",
+  "target": "上臂前侧",
+  "reps": 6,
+  "gear": 2,
+  "floor": false,
+  "tip": "肩膀放松，上臂靠近身体两侧，拇指朝前。手腕摆正，和小臂保持一条直线。",
+  "instruction": "呼气，双肘留在身侧，带动小臂向上弯。掌心始终相对，不用把肘往前送去够肩膀。",
+  "group": "手臂"
+ },
+ {
+  "id": "goblet-squat",
+  "k": "goblet-squat",
+  "name": "杯式深蹲",
+  "target": "大腿前侧和臀部",
+  "reps": 6,
+  "gear": 1,
+  "floor": false,
+  "tip": "双脚约与肩同宽，脚尖自然朝外。空手合掌，或双手稳稳托住一只竖放的轻哑铃上端，肘靠近身体。",
+  "instruction": "屈髋屈膝，膝盖顺着脚尖方向。脚跟贴地，背部自然伸展，只蹲到能稳稳站起的深度。",
+  "group": "臀腿"
+ },
+ {
+  "id": "glute-bridge",
+  "k": "glute-bridge",
+  "name": "徒手臀桥",
+  "target": "臀部",
+  "reps": 6,
+  "gear": 0,
+  "floor": true,
+  "tip": "双脚分开约与髋同宽，脚跟靠近臀部。双臂放在身侧，让头和肩膀自然贴地。",
+  "instruction": "轻收腹，双脚踩稳。肩到膝大致成一条线就够了，也可以抬低一些。别靠挺腰抬高。",
+  "group": "臀腿"
+ },
+ {
+  "id": "calf-raise",
+  "k": "calf-raise",
+  "name": "站姿提踵",
+  "target": "小腿后侧",
+  "reps": 6,
+  "gear": 0,
+  "floor": false,
+  "tip": "双脚分开约与髋同宽，脚尖朝前。双脚掌踩平，膝盖放松，用手扶墙保持平衡。",
+  "instruction": "前脚掌均匀踩地，感受小腿后侧收紧。身体向上，别向前扑，也别靠手把自己推起来。",
+  "group": "臀腿"
+ },
+ {
+  "id": "dumbbell-shrug",
+  "k": "dumbbell-shrug",
+  "name": "哑铃耸肩",
+  "target": "肩膀上方",
+  "reps": 6,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚踩实，目视前方，下巴微收。掌心朝向大腿，肩膀放松，双手靠近身侧。",
+  "instruction": "感受肩膀上方用力。手臂跟着肩膀走，不弯肘拉，也不向两侧抬。头留在原位。",
+  "group": "肩背"
+ },
+ {
+  "id": "shoulder-blade-squeezes",
+  "k": "scap",
+  "name": "站姿收肩胛",
+  "target": "上背部",
+  "reps": 4,
+  "gear": 0,
+  "floor": false,
+  "tip": "眼睛看前方，双臂垂在身侧。片中为背面示范，手指放松。",
+  "instruction": "呼气轻收肩胛，别用力挺胸。吸气自然放松。",
+  "group": "肩背"
+ },
+ {
+  "id": "bodyweight-good-mornings",
+  "k": "hinge",
+  "name": "徒手屈髋",
+  "target": "臀部和大腿后侧",
+  "reps": 4,
+  "gear": 0,
+  "floor": false,
+  "tip": "双脚约与髋同宽，指尖轻放耳侧，手别压后颈。肩膀紧就双手叉腰。",
+  "instruction": "吸气，把臀部往后送，上身顺势前倾，头和背保持一条线。大腿后侧有轻微拉伸就好。",
+  "group": "臀腿"
+ },
+ {
+  "id": "wall-slides",
+  "k": "slide",
+  "name": "背靠墙滑臂",
+  "target": "肩部和上背部",
+  "reps": 4,
+  "gear": 0,
+  "floor": false,
+  "tip": "上背轻靠墙，手肘朝两侧，掌心向前。手背靠近墙面，贴不到也不用硬压。",
+  "instruction": "呼气，腰背保持自然，双手缓慢上滑。只到肩膀舒服的位置，不必完全伸直。",
+  "group": "肩背"
+ },
+ {
+  "id": "wall-push-up",
+  "k": "push",
+  "name": "靠墙俯卧撑",
+  "target": "胸部和上臂后侧",
+  "reps": 4,
+  "gear": 0,
+  "floor": false,
+  "tip": "面向结实的墙，手掌防滑，避开门窗、开关和挂件。手掌与肩差不多高，略宽于肩。双脚稍向后站，脚跟踩实，头到脚踝大致成直线。",
+  "instruction": "吸气，双肘斜向后下方，身体一起向前。脸和墙留出距离，别伸头去碰墙。",
+  "group": "胸腹"
+ },
+ {
+  "id": "prone-w-raise",
+  "k": "prone-w-raise",
+  "name": "俯卧 W 抬臂",
+  "target": "肩后侧和上背部",
+  "reps": 6,
+  "gear": 0,
+  "floor": true,
+  "tip": "眼睛看向地面，双肘弯曲放在肩的斜下方，拇指向上。腿放松，胸口和骨盆贴地。",
+  "instruction": "呼气，肩胛骨轻轻靠拢，保持手臂形状。只抬一点，别仰头或挺腰。",
+  "group": "肩背"
+ },
+ {
+  "id": "cat-cow",
+  "k": "cat-cow",
+  "name": "猫牛式",
+  "target": "背部活动",
+  "reps": 6,
+  "gear": 0,
+  "floor": true,
+  "tip": "手掌在肩下，膝盖在髋下。先让背放平，再轻轻抬起尾骨，肚子微微下沉，不用仰头。",
+  "instruction": "呼气，双手轻推地面，收起尾骨，背部慢慢向上拱。让头自然垂下。",
+  "group": "活动"
+ },
+ {
+  "id": "arm-crossovers",
+  "k": "arm-crossovers",
+  "name": "站姿交叉展臂",
+  "target": "肩部和胸部活动",
+  "reps": 6,
+  "gear": 0,
+  "floor": false,
+  "tip": "双脚站稳，双臂抬到肩高或稍低，手肘放松，掌心朝前。",
+  "instruction": "呼气，双臂在胸前一上一下交叉。肩膀保持放松，不必摸到对面的肩。",
+  "group": "胸腹"
+ },
+ {
+  "id": "wall-tibialis-raise",
+  "k": "wall-tibialis-raise",
+  "name": "靠墙抬脚尖",
+  "target": "小腿前侧",
+  "reps": 6,
+  "gear": 0,
+  "floor": false,
+  "tip": "上背和臀部靠在牢固的墙面，脚稍向前。双脚分开约与髋同宽，脚尖向前，膝盖放松。双脚踩实再开始。",
+  "instruction": "呼气，脚跟保持贴地，把前脚掌朝小腿方向抬起一点。手臂自然下垂。",
+  "group": "臀腿"
+ },
+ {
+  "id": "knee-push-up",
+  "k": "knee-push-up",
+  "name": "跪姿俯卧撑",
+  "target": "胸部和上臂后侧",
+  "reps": 6,
+  "gear": 0,
+  "floor": true,
+  "tip": "手掌放在肩膀下方稍外侧，双膝向后移到肩、髋和膝大致成一条直线。眼睛看地面。",
+  "instruction": "吸气，双肘斜向后弯，胸和臀一起下降。只降到能稳稳推回的高度，别伸下巴。",
+  "group": "胸腹"
+ },
+ {
+  "id": "crunches",
+  "k": "crunches",
+  "name": "仰卧卷腹",
+  "target": "腹部",
+  "reps": 6,
+  "gear": 0,
+  "floor": true,
+  "tip": "双脚与髋同宽，双手交叉放胸前，或指尖轻放耳边。下巴和胸口之间留点空间。",
+  "instruction": "呼气，收紧腹部，让肋骨靠近骨盆。只卷起上背一点，腰留在地面，不需要坐起来。",
+  "group": "胸腹"
+ },
+ {
+  "id": "dumbbell-floor-press",
+  "k": "dumbbell-floor-press",
+  "name": "哑铃地板卧推",
+  "target": "胸部和上臂后侧",
+  "reps": 6,
+  "gear": 2,
+  "floor": true,
+  "tip": "先空手在防滑地面仰卧，听口令练习。用两只轻哑铃时，坐好后让哑铃靠在大腿上，握稳贴身慢慢躺下。拿放不熟练就全程空手。",
+  "instruction": "呼气，双手一起向上推，肩背贴地，手肘自然伸直。双手留点距离，别移到脸上方。",
+  "group": "胸腹"
+ },
+ {
+  "id": "biceps-curl",
+  "k": "biceps-curl",
+  "name": "掌心向上弯举",
+  "target": "上臂前侧",
+  "reps": 6,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚站稳，双肘放在身体两侧，手腕保持平直。肩膀自然放松。",
+  "instruction": "呼气，双手同时靠近肩膀，上臂留在身体两侧。弯到舒服的位置，别往后仰。",
+  "group": "手臂"
+ },
+ {
+  "id": "dumbbell-romanian-deadlift",
+  "k": "dumbbell-romanian-deadlift",
+  "name": "哑铃罗马尼亚硬拉",
+  "target": "臀部和大腿后侧",
+  "reps": 6,
+  "gear": 2,
+  "floor": false,
+  "tip": "双脚与髋同宽，膝盖微弯。手臂自然垂下，肩放松，腰背保持自然。",
+  "instruction": "吸气，髋部弯折，上身顺势前倾。双手靠近腿，大腿后侧有轻微拉伸就停，不必低过膝盖。",
+  "group": "臀腿"
+ },
+ {
+  "id": "sumo-squat",
+  "k": "sumo-squat",
+  "name": "宽站距深蹲",
+  "target": "臀部和大腿内侧",
+  "reps": 6,
+  "gear": 1,
+  "floor": false,
+  "tip": "双手在身前自然垂下，空手或双手握稳一只竖放的轻哑铃上端。脚尖和膝盖朝同一方向。",
+  "instruction": "吸气，膝盖顺着脚尖弯曲，双手垂在两腿之间。脚跟踩实，蹲到自己舒服的深度就好，哑铃不用碰地。",
+  "group": "臀腿"
+ }
+];
+const courses=[
+ {
+  "id": "shoulder-1",
+  "goal": "让肩胛骨轻轻靠近再松开，抬臂时还能自然呼吸。",
+  "warmup": "找一面牢固的空墙。轻松走动 5 至 10 分钟，双臂随步子摆动。",
+  "cooldown": "放下双臂，离墙慢走，双手自然摆动，等呼吸平稳。",
+  "easier": "肩胛只轻收一点。手臂向上滑一小段就回来，不必紧贴墙面。",
+  "check": "最后两次滑臂，我能不挺腰、不屏气地把手放回原位吗？",
+  "next": "能就下次学屈髋。拿不准就重练本课，在腰要拱起之前停住。",
+  "version": 1,
+  "name": "收肩胛，再滑墙",
+  "group": "肩背",
+  "brief": "站姿轻收，再靠墙抬臂",
+  "intro": "肩胛骨是上背两侧的两块扁骨。先试着让它们轻轻靠近，再松开。滑臂时让它们跟着手臂自然移动。",
+  "steps": [
+   {
+    "id": "shoulder-blade-squeezes",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 45,
+    "focus": "双手放松，肩胛骨轻轻靠拢，再松回原位。别把肩膀提到耳边。",
+    "bodyweightOnly": true
+   },
+   {
+    "id": "wall-slides",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 0,
+    "focus": "背靠墙，屈肘慢慢向上滑，再原路滑下。腰要拱起时就降低高度。",
+    "bodyweightOnly": true
+   }
+  ],
+  "actions": [
+   "shoulder-blade-squeezes",
+   "wall-slides"
+  ]
+ },
+ {
+  "id": "shoulder-2",
+  "goal": "分清哪里在动。屈髋时臀部后移，推墙时肩和髋一起移动。",
+  "warmup": "找稳固墙面，脚下防滑。轻松走动 5 至 10 分钟，再用手摸到大腿根的折痕。",
+  "cooldown": "向墙迈近一步，站稳再松手。慢走几步，放松手腕。",
+  "easier": "臀部少往后送一点。推墙时把脚移近墙面，手肘少弯一些。",
+  "check": "我能让臀部先向后移，又能在推墙时让肩和髋同时离墙吗？",
+  "next": "两点都能做到就学划船。若屈髋变成下蹲或推墙时塌腰，缩小幅度重练本课。",
+  "version": 1,
+  "name": "学会俯身和推墙",
+  "group": "肩背",
+  "brief": "先让髋动，再让身体保持一条线",
+  "intro": "先把大腿根当作折叠处，练习俯身。再面向墙站好，推墙时让身体像一块平板一起移动。",
+  "steps": [
+   {
+    "id": "bodyweight-good-mornings",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 45,
+    "focus": "膝微弯，臀部向后送，上身跟着前倾。脚掌踩稳，髋回到脚上方。",
+    "bodyweightOnly": true
+   },
+   {
+    "id": "wall-push-up",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 0,
+    "focus": "面对墙，双手撑稳。弯肘让胸口靠近墙，再推开，别只把头往前伸。",
+    "bodyweightOnly": true
+   }
+  ],
+  "actions": [
+   "bodyweight-good-mornings",
+   "wall-push-up"
+  ]
+ },
+ {
+  "id": "shoulder-3",
+  "goal": "先屈髋停稳，再单独移动手肘，学会俯身划船。",
+  "warmup": "身后留出臀部后移的空间。轻松走动 5 至 10 分钟，放松双膝，双手自然垂下。",
+  "cooldown": "双手放下，脚掌踩稳，髋向前回到站姿，慢走放松。",
+  "easier": "少俯身一点，肘只向后拉一小段。站不稳就先回到第 2 课。",
+  "check": "最后两次拉肘时，我的上身能保持同一个倾斜角度吗？",
+  "next": "能稳住就学飞鸟。若每拉一次都要起身借力，下次空手重练本课。",
+  "version": 1,
+  "name": "稳住上身再划船",
+  "group": "肩背",
+  "brief": "空手练习，只有肘向后走",
+  "intro": "屈髋时记住能站稳的位置。换到划船时回到这个位置，先让手臂垂下，再慢慢拉肘。",
+  "steps": [
+   {
+    "id": "bodyweight-good-mornings",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 45,
+    "focus": "每次俯身时停一拍，感觉双脚都踩得实，再站起来。",
+    "bodyweightOnly": true
+   },
+   {
+    "id": "bent-over-row",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 0,
+    "focus": "从肩膀下方开始，弯肘沿身侧拉到下肋旁。手落回肩下，上身角度不变。",
+    "bodyweightOnly": true
+   }
+  ],
+  "actions": [
+   "bodyweight-good-mornings",
+   "bent-over-row"
+  ]
+ },
+ {
+  "id": "shoulder-4",
+  "goal": "让手臂向两侧打开。与划船相比，这次肘弯的角度几乎不变。",
+  "warmup": "左右各留出一臂宽。轻松走动 5 至 10 分钟，再空手比一下后拉和外展。",
+  "cooldown": "先放低双手，站稳并放好哑铃，慢走至呼吸平稳。",
+  "easier": "放下哑铃，手臂只打开一小段。保持不住俯身就站直休息。",
+  "check": "最后两次打开手臂时，我的肘仍然微弯，双手没有拉回肋旁吗？",
+  "next": "能分清两条路线就学侧平举。若仍做成划船，下次空手重练本课。",
+  "version": 1,
+  "name": "俯身向两侧打开",
+  "group": "肩背",
+  "brief": "反向飞鸟，保持肘的弯度",
+  "intro": "先回想肩胛骨靠近又松开的感觉。练飞鸟时，想象两臂围着一个大球，慢慢张开，再沿原路合拢。",
+  "steps": [
+   {
+    "id": "shoulder-blade-squeezes",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 45,
+    "focus": "肩胛骨轻轻靠近，停一拍就松开。不要把胸口往前顶。",
+    "bodyweightOnly": true
+   },
+   {
+    "id": "reverse-fly",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 0,
+    "focus": "屈髋站稳，肘微弯，双手向两侧分开，肘最多到肩高。慢慢回到肩下。",
+    "bodyweightOnly": false
+   }
+  ],
+  "actions": [
+   "shoulder-blade-squeezes",
+   "reverse-fly"
+  ]
+ },
+ {
+  "id": "shoulder-5",
+  "goal": "离开墙面后，站直也能把双臂向两侧抬起，再慢慢放下。",
+  "warmup": "准备牢固的墙面和能张开双臂的空地。轻松走动 5 至 10 分钟，双臂自然摆动。",
+  "cooldown": "放好哑铃，双手垂在身侧，慢走几步，放松肩颈。",
+  "easier": "先空手，抬到一半就慢慢放下。快要借力时再降低高度。",
+  "check": "最后两次侧平举，我能不摆身体，数足两拍放下手臂吗？",
+  "next": "能就下次做综合练习。若手臂一下就掉下来，空手降低高度重练本课。",
+  "version": 1,
+  "name": "站直，慢放侧平举",
+  "group": "肩背",
+  "brief": "离墙后也能控制放下的速度",
+  "intro": "先借墙面感受身体直立。再离开墙站稳，这次手臂从身体两侧出发，放下时给自己留两拍。",
+  "steps": [
+   {
+    "id": "wall-slides",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 45,
+    "focus": "背靠墙，向上滑到舒服的高度。数一、二，慢慢滑回起点。",
+    "bodyweightOnly": true
+   },
+   {
+    "id": "lateral-raise",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 0,
+    "focus": "离墙站直，肘微弯，双臂向两侧抬，最多到肩高。用两拍回到大腿旁。",
+    "bodyweightOnly": false
+   }
+  ],
+  "actions": [
+   "wall-slides",
+   "lateral-raise"
+  ]
+ },
+ {
+  "id": "shoulder-6",
+  "goal": "自己选对姿势和手肘路线，连贯完成划船、飞鸟和侧平举。",
+  "warmup": "身后和两侧留空。轻松走动 5 至 10 分钟，空手比划后拉、打开和站直侧举。",
+  "cooldown": "放好哑铃，慢走至呼吸平稳。回想哪一次换动作最需要停下来想一想。",
+  "easier": "全程空手。每步之间站直多休息一会儿，准备好再换姿势。",
+  "check": "我能说出哪一步弯肘后拉、哪一步俯身打开、哪一步站直侧举吗？",
+  "next": "三步都能分清且做得稳，就按需复练。若有混淆，划船回第 3 课，飞鸟回第 4 课，侧举回第 5 课。",
+  "version": 1,
+  "name": "分清拉、展、举",
+  "group": "肩背",
+  "brief": "每次换动作前，先说出手肘的路线",
+  "intro": "每步结束都站直休息。下一步开始前先问自己，身体要俯下去吗？手肘要弯起来吗？再看示范核对。",
+  "steps": [
+   {
+    "id": "bodyweight-good-mornings",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 45,
+    "focus": "找到能稳住的俯身角度，停一拍，再把髋送回双脚上方。",
+    "bodyweightOnly": true
+   },
+   {
+    "id": "bent-over-row",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 60,
+    "focus": "俯身后弯肘向后拉，手靠近下肋，再伸回肩下。结束后站直休息。",
+    "bodyweightOnly": false
+   },
+   {
+    "id": "reverse-fly",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 60,
+    "focus": "重新屈髋。这次肘保持微弯，两手向外分开，再慢慢合拢。",
+    "bodyweightOnly": false
+   },
+   {
+    "id": "lateral-raise",
+    "trialGoal": 2,
+    "workGoal": 4,
+    "restSec": 0,
+    "focus": "站直再向两侧抬臂，最多到肩高，慢数两拍放下，身体保持不动。",
+    "bodyweightOnly": false
+   }
+  ],
+  "actions": [
+   "bodyweight-good-mornings",
+   "bent-over-row",
+   "reverse-fly",
+   "lateral-raise"
+  ]
+ }
+];
+
+'use strict'
+const main=document.querySelector('main'), lookup=id=>library.find(a=>a.id===id)
+const key='move.practice.v1.records',prefKey='move.practice.v1.quality', grade=['全部','肩背','臀腿','胸腹','手臂','活动','徒手']
+const two=n=>String(n).padStart(2,'0'), seconds=t=>Math.floor(t/60)+':'+two(Math.floor(t%60))
+let screen='',filter='全部',lastY=0,current=null,lesson=-1,step=0,timer=null,muted=false
+let entries=[],saved=true,returnTo='home',wake=null,suspendPlayer=null
+let hi=matchMedia('(min-width: 741px)').matches&&!navigator.connection?.saveData
+try{
+ const pref=localStorage.getItem(prefKey)
+ if(pref==='hd'||pref==='mobile')hi=pref==='hd'
+}catch{}
+try{
+ const rows=JSON.parse(localStorage.getItem(key)||'[]')
+ if(!Array.isArray(rows))throw Error()
+ entries=rows.filter(r=>r&&lookup(r.id)&&Number.isInteger(r.n)&&r.n>0&&r.n<=lookup(r.id).reps&&Number.isFinite(r.at)&&Number.isInteger(r.lesson)&&r.lesson>=-1&&r.lesson<courses.length).slice(0,500)
+}catch{saved=false}
+const warn=()=>saved?'记录只保存在当前浏览器，换设备或清理数据后不会同步。':'本地存储暂时不可用，新增记录只在本次打开期间保留。刷新或关闭页面后会丢失。'
+const storageNotice=()=>saved?'':'<p role="status">'+warn()+'</p>'
+function record(r){
+ entries.unshift(r);entries=entries.slice(0,500)
+ try{if(saved)localStorage.setItem(key,JSON.stringify(entries))}catch{saved=false}
+}
+const btn=(go,name,cl='btn')=>'<button data-go="'+go+'" class="'+cl+'">'+name+'</button>'
+const guard='<div class="notice">先轻松走动 5–10 分钟，首次练习请空手。按舒适幅度活动，有疼痛或明显不适就停止。</div>'
+function draw(view,html){
+ clearInterval(timer);suspendPlayer=null
+ const old=main.querySelector('video')
+ if(old){document.onfullscreenchange=null;old.onerror=old.onloadedmetadata=null;old.pause();old.removeAttribute('src');old.load()}
+ if(wake){wake.release().catch(()=>{});wake=null}
+ screen=view
+ document.body.classList.toggle('playing',view==='play')
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('sel',x.dataset.go===view))
+ main.innerHTML=html
+ scrollTo(0,0)
+}
+function home(restore=false){
+ lesson=-1;step=0
+ const data=library.filter(a=>filter==='全部'||(filter==='徒手'?!a.gear:a.group===filter))
+ draw('home','<section class="hero"><div class="eyebrow">居家训练　 /　 6 节课</div><h1>肩背零基础</h1><div class="sub">第一课只需要一面墙</div>'+btn('lesson:0','开始第一课　↗','btn lime')+'</section>'+
+ '<div class="between"><h2>动作库</h2><small>'+data.length+' 个动作</small></div><div class="chips">'+grade.map((v,i)=>btn('filter:'+i,v,'pill'+(v===filter?' sel':''))).join('')+'</div>'+
+ '<div class="grid">'+data.map((x,index)=>btn('watch:'+x.id,'<span class="thumb"><img loading="'+(index<4?'eager':'lazy')+'" width="640" height="800" alt="" src="posters/'+x.id+'.jpg"><span aria-hidden="true"></span></span><b>'+x.name+'</b><small>'+x.target+' · '+(x.gear?'可选哑铃':'徒手')+'</small>','card')).join('')+'</div>'+guard+
+ '<div class="notice">AI 教练示范，配中文口令。发力高亮和轨迹仅作示意。这里不启用摄像头，跟练后请按实际次数记录。</div>')
+ const selected=main.querySelector('.pill.sel')
+ if(selected)selected.parentElement.scrollLeft=Math.max(0,selected.offsetLeft-130)
+ if(restore)scrollTo(0,lastY)
+}
+function courseList(){
+ lesson=-1
+ draw('course','<div class="narrow"><h1>肩背零基础</h1><p>每个动作先看示范，空手试做 2 次，再跟练 4 次。前三课全程空手。</p>'+courses.map((c,i)=>btn('lesson:'+i,'<img alt="" src="posters/'+c.steps[c.steps.length-1].id+'.jpg"><div><div class="eyebrow">第 '+two(i+1)+' 课　 ·　 '+c.steps.length+' 个动作</div><b>'+c.name+'</b><small>'+c.brief+'</small></div>','course')).join('')+guard+'</div>')
+}
+function playTime(c){
+ return seconds(c.steps.reduce((n,s)=>n+36+9+3+s.workGoal*4.5+s.restSec,0))
+}
+const shownWithWeights=s=>s.bodyweightOnly&&lookup(s.id).gear
+const equipmentNote=s=>shownWithWeights(s)?'示范拿哑铃，本课空手做。':''
+const restCue=s=>!s.bodyweightOnly&&lookup(s.id).gear?'慢慢站直，用了哑铃就先放稳。':'放松双手，休息一下。'
+function overview(i){
+ lesson=i;step=0
+ const c=courses[i]
+ draw('overview','<div class="narrow">'+btn('course','‹　全部课程','back')+'<div class="sheet"><div class="eyebrow">肩背零基础　 /　 '+two(i+1)+'</div><h2>'+c.name+'</h2><p>'+c.goal+'</p><strong>热身</strong><p>'+c.warmup+'</p>'+
+ c.steps.map((s,n)=>'<div class="step"><img alt="" width="80" height="100" src="posters/'+s.id+'.jpg"><div><b>'+two(n+1)+'　'+lookup(s.id).name+'</b><p>'+equipmentNote(s)+s.focus+'</p><small>试做 '+s.trialGoal+' 次　正式 '+s.workGoal+' 次　'+(s.restSec?'休息 '+s.restSec+' 秒':'放松收尾')+'</small></div></div>').join('')+'<p class="easier"><strong>想轻松一点</strong><br>'+c.easier+'</p></div><div class="stack">'+btn('sequence','整节连播　'+playTime(c),'btn')+btn('begin','热身好了，开始第一项','btn light')+'</div><p>连播会自动切换教学、试做和正式组，组间按课表休息。放稳手机、完成热身再开始。实际次数在整节结束后填写。</p>'+guard+'</div>')
+}
+function detail(){
+ const a=current,c=courses[lesson],s=c?.steps[step]
+ const bare=!a.gear||s?.bodyweightOnly
+ draw('detail','<div class="narrow">'+btn('back',c?'‹　课程内容':'‹　返回','back')+'<div class="sheet"><div class="eyebrow">'+(c?'第 '+(lesson+1)+' 课　 /　 动作 '+(step+1)+' / '+c.steps.length:a.target)+'</div><div class="focus"><img alt="" width="88" height="110" src="posters/'+a.id+'.jpg"><div><h2>'+a.name+'</h2><div class="lead">'+(bare?'全程空手'+(a.gear?'，无需拿哑铃':''):'先空手，正式组可选 '+a.gear+' 只轻哑铃')+'</div></div></div><p>'+(s?.bodyweightOnly&&a.gear?'空手跟着教练做动作。':'')+a.tip+'</p><p>'+(s?.focus||a.instruction)+'</p><div class="stack">'+btn('learn','▶　看教学和试做　36 秒')+btn('practice','直接跟练　'+a.reps+' 次','btn light')+'</div></div>'+guard+'<small>不启用相机，练完后按实际次数记录。'+(a.floor?'地面动作请用防滑垫，保持视线自然，听口令即可。':'')+'</small></div>')
+}
+function openStep(){
+ current=lookup(courses[lesson].steps[step].id)
+ detail()
+}
+function play(kind,continuous=false){
+ const course=courses[lesson]
+ let a=current,work=kind==='practice',duration=work?3+4.5*a.reps:36
+ const goal=a.reps,stepInfo=course?.steps[step]
+ let file=kind+'/'+a.id+'.mp4'
+ const hint=work?(stepInfo?.bodyweightOnly?'这组空手做，跟着语音调整节奏。':'跟着口令，在舒适的幅度内练习。'):'先看动作，倒数后空手试做 2 次。'
+ const exit=continuous?'back':lesson>=0?'detail':'back'
+ const title=work?'跟练':'教学'
+ const chapterTimes=[0,4.5,9,13.5,18,22.5]
+ const labels=['示范','准备','细节','轨迹','发力','试做']
+ const action=continuous?'':btn(work?'confirm':'practice',work?'结束并确认次数':'开始正式组　'+goal+' 次','btn primary')
+ draw('play','<div class="between top">'+btn(exit,'‹ 返回','back')+'<strong>'+a.name+'</strong>'+
+  '<div class="quality" role="group" aria-label="画质">'+btn('low','流畅','')+btn('high','高清','')+'</div></div>'+
+  '<div class="player'+(continuous?' sequence':'')+'"><div class="stage"><video playsinline webkit-playsinline preload="metadata" aria-label="'+a.name+' · '+title+'" poster="posters/'+a.id+'.jpg"></video>'+
+  '<button class="cover" aria-label="播放"><span>▶</span></button>'+(continuous?'<div class="interval" hidden></div>':'')+'</div>'+
+  '<div class="deck"><div class="playbar"><div class="controls">'+btn('toggle','暂停','btn')+btn('repeat','重播','')+btn('speed','1×','')+btn('sound',muted?'开声音':'静音','')+btn('full','全屏','')+'</div>'+
+  '<label class="seek"><span id="clock">0:00</span><input type="range" min="0" max="'+duration+'" step=".05" value="0" aria-label="播放位置"><span class="length">'+seconds(duration)+'</span></label>'+
+  '<div id="fault" role="status"></div>'+
+  (work?'':'<div class="chapters" aria-label="教学章节">'+labels.map((v,i)=>btn('seek:'+i,v,'')).join('')+'</div>')+
+  '</div>'+(continuous?'<div class="pausebar">'+btn('hold','暂停倒计时')+btn('extendPause','多休息 30 秒','btn light')+'</div>':'')+
+  '<p class="context">'+hint+'</p>'+action+(continuous?
+  '<small>有不适请停下。按返回可退出，结束后再记次数。</small>':
+  '<aside><strong>'+(work?'练习要点':'怎么做')+'</strong><p>'+a.tip+'</p><p>'+(stepInfo?.focus||a.instruction)+'</p>'+
+  '<small>画面里的高亮和轨迹用于演示，练习时不启用摄像头。'+(a.floor?'地面动作可以听口令跟练，无需抬头盯着屏幕。':'')+'有疼痛或明显不适时立即停止。</small></aside>'+
+  '<a class="download" href="hd/'+file+'" download="'+a.name+'-'+title+'.mp4">保存高清'+title+'视频 ↓</a>')+'</div></div>')
+ const v=main.querySelector('video'),cover=main.querySelector('.cover'),fault=main.querySelector('#fault'),range=main.querySelector('input')
+ const ctl=id=>main.querySelector('[data-go="'+id+'"]'),toggle=ctl('toggle')
+ const chapters=[...main.querySelectorAll('.chapters button')],clock=main.querySelector('#clock')
+ let wanted=0,position=0,rate=1,serial=0,loading=false,failed=false,autostart=true
+ let slow,switched=false,everPlayed=false,intermission=null
+ const player=main.querySelector('.player')
+ function awakeNeeded(){
+  return v.isConnected&&!document.hidden&&(intermission?intermission.running:!v.paused)
+ }
+ async function wakeUp(){
+  if(wake||!navigator.wakeLock||!awakeNeeded())return
+  try{
+   const lease=await navigator.wakeLock.request('screen')
+   if(wake||!awakeNeeded()){await lease.release();return}
+   wake=lease
+   lease.addEventListener('release',()=>{if(wake===lease)wake=null})
+  }catch{}
+ }
+ function release(){
+  if(wake){wake.release().catch(()=>{});wake=null}
+ }
+ function phase(){
+  const s=course.steps[step]
+  const empty=s.bodyweightOnly||!a.gear
+  main.querySelector('.top strong').textContent=a.name
+  const status='第 '+(step+1)+' / '+course.steps.length+' 项　'+(work?'正式组 · '+s.workGoal+' 次':'教学 · 试做 2 次')
+  const gear=empty?(a.gear?'示范拿哑铃，本课空手做。':'空手练习。'):(work?'可继续空手，或用轻哑铃。':'先空手试做。')
+  const context=main.querySelector('.context')
+  context.innerHTML='<b>'+status+'</b><br>'+gear+s.focus
+  v.setAttribute('aria-label',a.name+' · '+status)
+  v.poster='posters/'+a.id+'.jpg'
+  file=(work?'practice/':'learn/')+a.id+'.mp4'
+  duration=work?3+4.5*a.reps:36
+  range.max=duration
+  main.querySelector('.length').textContent=seconds(duration)
+  main.querySelector('.chapters').hidden=work
+ }
+ function countDown(){
+  if(!intermission)return
+  const it=intermission
+  const now=performance.now()
+  if(document.hidden&&it.running){holdBreak();return}
+  if(it.running)it.ms=Math.max(0,it.ms-(now-it.last))
+  it.last=now
+  it.face.textContent=seconds(Math.ceil(it.ms/1000))
+  it.face.style.setProperty('--sweep',(it.ms/it.total*360)+'deg')
+  if(it.ms>0||!it.running)return
+  clearInterval(timer)
+  intermission=null
+  player.classList.remove('betweenClips')
+  main.querySelector('.interval').hidden=true
+  ctl('high').disabled=ctl('low').disabled=false
+  if(failed){release();return}
+  start()
+ }
+ function holdBreak(){
+  const it=intermission
+  if(!it)return
+  it.running=!it.running
+  it.last=performance.now()
+  ctl('hold').textContent=it.running?'暂停倒计时':'继续倒计时'
+  if(it.running)wakeUp()
+  else release()
+ }
+ function advance(){
+  if(work&&step+1===course.steps.length){return courseCounts()}
+  const isRest=work,delay=isRest?course.steps[step].restSec:9
+  const restMessage=isRest?restCue(course.steps[step]):''
+  if(isRest){step++;current=a=lookup(course.steps[step].id)}
+  work=!work
+  phase()
+  const next=course.steps[step]
+  const message=isRest?restMessage+'<br>'+(equipmentNote(next)||'下一项先空手试做。'):(next.bodyweightOnly?'这组继续空手':'空手或选轻哑铃')
+  const box=main.querySelector('.interval')
+  box.innerHTML='<span>'+(isRest?'组间休息':'正式组准备')+'</span><b></b><img alt="" src="'+v.poster+'"><strong>'+a.name+'</strong><small>'+message+'</small>'
+  box.hidden=false
+  player.classList.add('betweenClips')
+  ctl('high').disabled=ctl('low').disabled=true
+  intermission={running:!document.hidden,ms:delay*1000,total:delay*1000,last:performance.now(),face:box.querySelector('b')}
+  ctl('hold').textContent=intermission.running?'暂停倒计时':'继续倒计时'
+  switched=false
+  setSource(hi,0,false)
+  countDown()
+  timer=setInterval(countDown,125)
+  wakeUp()
+  scrollTo(0,0)
+ }
+ if(continuous){
+  phase()
+  ctl('back').onclick=event=>{
+   event.stopPropagation()
+   suspendPlayer()
+   if(window.confirm('退出整节连播？本节次数还没记录，退出后要从第一项重新开始。'))overview(lesson)
+  }
+  ctl('hold').onclick=holdBreak
+  ctl('extendPause').onclick=()=>{
+   if(!intermission)return
+   intermission.total+=30000;intermission.ms+=30000;countDown()
+  }
+ }
+ function sync(){
+  const t=failed?position:loading?wanted:v.currentTime
+  if(v.readyState>=1&&!loading&&!v.error&&!failed)position=t
+  clock.textContent=seconds(t);range.value=t
+  chapters.forEach((b,i)=>b.classList.toggle('active',t>=chapterTimes[i]&&t<(chapterTimes[i+1]||duration+.5)))
+ }
+ function start(){
+  if(!v.isConnected||document.hidden)return
+  if(failed){switched=false;return setSource(hi,position,!intermission)}
+  if(intermission)return
+  const ver=serial
+  autostart=true
+  v.play().catch(e=>{
+   if(!v.isConnected||ver!==serial||e.name==='AbortError'||v.error)return
+   release();toggle.textContent='播放';cover.hidden=false;fault.textContent='轻点画面开始播放。'
+  })
+ }
+ function pauseResume(){
+  if(failed||v.paused){start();return}
+  autostart=false;v.pause()
+ }
+ function jump(t){
+  wanted=position=Math.max(0,Math.min(t,duration))
+  if(v.readyState>=1&&!loading)v.currentTime=wanted
+  sync()
+ }
+ function setSource(hd,at,resume){
+  serial++
+  const ver=serial
+  clearTimeout(slow)
+  hi=hd;loading=true;failed=false;wanted=position=at;autostart=resume
+  player.classList.remove('loadFailed')
+  try{localStorage.setItem(prefKey,hi?'hd':'mobile')}catch{}
+  ctl('low').setAttribute('aria-pressed',String(!hi))
+  ctl('high').setAttribute('aria-pressed',String(hi))
+  fault.textContent=switched?'高清暂时加载失败，已切至流畅。':''
+  slow=setTimeout(()=>{
+   if(v.isConnected&&ver===serial&&loading&&!failed)fault.textContent=hi?'正在载入高清画面，也可以点「流畅」先练。':'正在载入视频，请稍候。'
+  },3200)
+  v.onloadedmetadata=()=>{
+   if(!v.isConnected||ver!==serial||v.error)return
+   loading=false;clearTimeout(slow)
+   if(wanted>0)v.currentTime=wanted
+   v.playbackRate=rate;sync()
+   if(autostart&&v.paused&&!document.hidden)start()
+   if(!autostart){v.pause();cover.hidden=false;toggle.textContent='继续';fault.textContent=switched?'高清暂时加载失败，已切至流畅。':''}
+  }
+  v.onerror=()=>{
+   if(!v.isConnected||ver!==serial||!v.error)return
+   if(hi&&!switched){switched=true;setSource(false,position,autostart);return}
+   clearTimeout(slow);loading=false;failed=true
+   player.classList.add('loadFailed')
+   fault.textContent=intermission?'下一段视频加载失败。请检查网络后重试。':'视频暂时无法加载。检查网络后点重试，或切换画质。'
+   cover.hidden=false;toggle.textContent='重试'
+  }
+  v.muted=muted;v.src=(hi?'hd/':'')+file
+  v.defaultPlaybackRate=rate;v.playbackRate=rate
+  sync()
+  if(resume)start()
+  else v.load()
+ }
+ suspendPlayer=()=>{
+  if(intermission?.running)holdBreak()
+  if(!v.paused)v.pause()
+  if(!intermission){autostart=false;cover.hidden=false;toggle.textContent=failed?'重试':'继续'}
+  release()
+ }
+ v.addEventListener('playing',()=>{
+  if(!v.isConnected)return
+  if(document.hidden||intermission){v.pause();return}
+  everPlayed=true;clearTimeout(slow);cover.hidden=true;toggle.textContent='暂停'
+  fault.textContent=switched?'本次已切换至流畅画质。':''
+  wakeUp()
+ })
+ v.addEventListener('pause',()=>{
+  if(!v.isConnected||intermission)return
+  if(!loading&&!failed){autostart=false;cover.hidden=false;toggle.textContent=everPlayed?'继续':'播放'}
+  release()
+ })
+ v.addEventListener('ended',()=>{
+  if(!v.isConnected||!v.ended)return
+  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+  if(v.webkitDisplayingFullscreen)v.webkitExitFullscreen()
+  if(continuous)advance()
+  else work?confirmCount():ready()
+ })
+ v.addEventListener('timeupdate',sync)
+ range.oninput=()=>jump(Number(range.value))
+ v.onclick=cover.onclick=pauseResume
+ toggle.onclick=pauseResume
+ ctl('repeat').onclick=()=>{jump(0);start()}
+ ctl('speed').onclick=e=>{rate=rate===1?.75:rate===.75?.5:1;v.playbackRate=rate;e.currentTarget.textContent=rate+'×'}
+ ctl('sound').onclick=e=>{muted=!muted;v.muted=muted;e.currentTarget.textContent=muted?'开声音':'静音'}
+ ctl('full').onclick=async()=>{
+  try{
+   if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()
+   else{v.controls=true;await v.requestFullscreen()}
+  }catch{fault.textContent='当前无法全屏，可以继续在页面内播放。'}
+  finally{if(!document.fullscreenElement)v.controls=false}
+ }
+ document.onfullscreenchange=()=>{if(!document.fullscreenElement)v.controls=false}
+ for(const hd of [false,true])ctl(hd?'high':'low').onclick=()=>{
+  if(intermission||(hd===hi&&!failed))return
+  const resume=!failed&&(loading?autostart:!v.paused)
+  switched=false;setSource(hd,failed?position:loading?wanted:v.currentTime,resume)
+ }
+ chapters.forEach((b,i)=>b.onclick=()=>{jump(chapterTimes[i]);start()})
+ setSource(hi,0,true)
+}
+function ready(){
+ const bare=courses[lesson]?.steps[step].bodyweightOnly||!current.gear
+ draw('ready','<div class="narrow"><div class="sheet"><p>试做结束</p><h1>'+current.name+'</h1><p>'+(bare?'继续空手。':'站稳或放稳身体。可以继续空手，感觉稳定且没有不适再用轻哑铃。')+'准备好后点开始。</p><div class="stack">'+btn('practice','正式跟练　'+current.reps+' 次')+btn('learn','再看教学','btn light')+btn('back','先休息','light btn')+'</div></div></div>')
+}
+function courseCounts(){
+ const c=courses[lesson]
+ draw('totals','<div class="narrow sheet"><div class="eyebrow">第 '+two(lesson+1)+' 课　/　放松</div><h2>'+c.name+'</h2><p>'+c.cooldown+'</p><h3>正式组实际做了几次？</h3><p>试做不用算。未做请选 0 次。</p>'+
+ c.steps.map((s,i)=>'<div class="between"><label for="set'+i+'">'+lookup(s.id).name+'</label><select id="set'+i+'"><option value="">请选择</option>'+Array.from({length:s.workGoal+1},(_,j)=>'<option value="'+j+'">'+j+' 次</option>').reverse().join('')+'</select></div>').join('')+
+ '<p id="warn" role="status"></p><div class="stack">'+btn('writeSets','保存实际次数')+btn('course','不记录，回到课程','btn light')+'</div><p>'+warn()+'</p></div>')
+}
+function writeSets(){
+ if(screen!=='totals')return
+ const c=courses[lesson],values=[...main.querySelectorAll('select')].map(b=>b.value)
+ if(c.steps.some((s,i)=>!values[i]||!Number.isInteger(+values[i])||+values[i]<0||+values[i]>s.workGoal)){
+  main.querySelector('#warn').textContent='请为每个动作选择实际次数。';return
+ }
+ const at=Date.now()
+ c.steps.forEach((s,i)=>{if(+values[i])record({id:s.id,n:+values[i],lesson,at})})
+ const count=values.reduce((n,x)=>n + Number(x),0)
+ const complete=c.steps.every((s,i)=>+values[i]===s.workGoal)
+ draw('end','<div class="narrow sheet"><div class="eyebrow">第 '+two(lesson+1)+' 课　/　回顾</div><h2>'+(count?'已记录 '+count+' 次':'本次未记录')+'</h2>'+
+ (complete?'<p>'+c.check+'</p><p>'+c.next+'</p>':'<p>今天练到这里即可，下次按自己的节奏再试。</p>')+'<p>'+warn()+'</p><div class="stack">'+btn('course','回到六节课')+btn('log','查看记录','btn light')+'</div></div>')
+}
+function confirmCount(){
+ draw('confirm','<div class="narrow"><div class="sheet"><h2>'+current.name+'</h2><p>完整做完一个来回算一次。没跟上就填实际次数。</p><div class="between"><label for="count">这组完成了几次？</label><select id="count"><option value="">请选择</option>'+Array.from({length:current.reps+1},(_,i)=>'<option value="'+i+'">'+i+' 次</option>').reverse().join('')+'</select></div><p id="warn" role="status"></p><div class="stack">'+btn('save','确认次数')+btn('practice','重新跟练','btn light')+btn('stop','有不适，停止练习','btn light')+'</div></div></div>')
+}
+function save(){
+ if(screen!=='confirm')return
+ const v=document.querySelector('#count').value,n=Number(v)
+ if(!v||!Number.isInteger(n)||n<0||n>current.reps){document.querySelector('#warn').textContent='请先选择实际次数。';return}
+ const c=courses[lesson]
+ if(n>0)record({id:current.id,n,lesson,at:Date.now()})
+ if(n!==current.reps){
+  draw('short','<div class="narrow sheet"><h2>'+(n?'已记录 '+n+' 次':'本组未记录')+'</h2>'+(n?storageNotice():'')+'<p>这一组还未完成。先休息，准备好后再练。</p>'+btn('detail','回到本动作')+' '+btn('home','结束','btn light')+'</div>')
+  return
+ }
+ if(c&&step<c.steps.length-1)return rest(c)
+ draw('end','<div class="narrow sheet"><div class="eyebrow">'+(c?'第 '+(lesson+1)+' 课结束':'本组结束')+'</div><h2>'+(c?c.name:current.name+' · '+n+' 次')+'</h2><p>'+(c?c.cooldown:(current.gear?'用了器械就先放稳。':'')+'放松身体，让呼吸恢复平稳。')+'</p>'+(c?'<strong>'+c.check+'</strong><p>'+c.next+'</p>':'')+'<p>'+warn()+'</p><div class="stack">'+btn(c?'course':'detail',c?'回到六节课':'再练一组')+btn('log','查看记录','btn light')+'</div></div>')
+}
+function rest(c){
+ let until=Date.now()+c.steps[step].restSec*1000
+ draw('rest','<div class="narrow sheet"><div class="eyebrow">'+restCue(c.steps[step])+'</div><div class="big"></div>'+storageNotice()+'<h2>下一项 · '+lookup(c.steps[step+1].id).name+'</h2><p>'+equipmentNote(c.steps[step+1])+c.steps[step+1].focus+'</p><div class="stack">'+btn('next','准备好，查看下一项')+btn('extend','多休息 30 秒','btn light')+btn('course','结束本次练习','btn light')+'</div></div>')
+ const tick=()=>{main.querySelector('.big').textContent=seconds(Math.max(0,Math.ceil((until-Date.now())/1000)))}
+ main.querySelector('[data-go=extend]').onclick=()=>{until=Math.max(Date.now(),until)+30000;tick()}
+ tick();timer=setInterval(tick,250)
+}
+function log(){
+ lesson=-1
+ draw('log','<div class="narrow"><h1>练习记录</h1><p>'+warn()+'</p>'+(entries.length?entries.map(r=>btn('pick:'+r.id,'<img alt="" src="posters/'+r.id+'.jpg"><div><small>'+new Date(r.at).toLocaleString('zh-CN')+'</small><b>'+lookup(r.id).name+'　'+r.n+' 次</b><small>'+(r.lesson<0?'单练':'肩背 · 第 '+(r.lesson+1)+' 课')+'</small></div>','course')).join(''):'<div class="sheet"><h3>还没有记录</h3><p>正式跟练后确认次数，就能在这里找到它。</p>'+btn('home','去选动作')+'</div>')+'</div>')
+}
+document.addEventListener('click',event=>{
+ const b=event.target.closest('[data-go]')
+ if(!b||!b.isConnected)return
+ const [go,x]=b.dataset.go.split(':')
+ switch(go){
+ case 'home':home();break
+ case 'filter':filter=grade[+x];lastY=scrollY;home(true);break
+ case 'watch':returnTo='home';lastY=scrollY;current=lookup(x);lesson=-1;play('learn');break
+ case 'pick':returnTo=screen;lastY=scrollY;current=lookup(x);lesson=-1;detail();break
+ case 'course':courseList();break
+ case 'lesson':overview(+x);break
+ case 'begin':openStep();break
+ case 'sequence':if(screen==='overview'){step=0;current=lookup(courses[lesson].steps[0].id);play('learn',true)}break
+ case 'writeSets':writeSets();break
+ case 'next':if(screen==='rest'){step++;openStep()}break
+ case 'back':lesson>=0?overview(lesson):returnTo==='log'?log():home(true);break
+ case 'detail':detail();break
+ case 'learn':case 'practice':play(go);break
+ case 'confirm':confirmCount();break
+ case 'stop':draw('stop','<div class="narrow sheet"><h2>先停下休息</h2><p>如果用了器械，先放稳。不要带痛继续。若疼痛反复或持续，请咨询专业医护人员。</p>'+btn('home','回到动作库')+'</div>');break
+ case 'save':save();break
+ case 'log':log();break
+ }
+})
+document.addEventListener('visibilitychange',()=>{if(document.hidden)suspendPlayer?.()})
+window.addEventListener('pagehide',()=>suspendPlayer?.())
+const initial=new URLSearchParams(location.search)
+if(lookup(initial.get('action'))){current=lookup(initial.get('action'));detail()}
+else if(/^[1-6]$/.test(initial.get('lesson')||''))overview(+initial.get('lesson')-1)
+else home()
+</script>
+</body>
+</html>
